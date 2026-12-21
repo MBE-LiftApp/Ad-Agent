@@ -235,40 +235,46 @@ def find_chrome():
     sys.exit("Chrome/Chromium not found")
 
 
+def render_ad(key, ad, i, png, chrome=None, photo_n=None):
+    """Render one ad dict to png. i picks the sky mood and floor number."""
+    chrome = chrome or find_chrome()
+    b = CFG["brands"][key]
+    c2d, c2l = shade(b["c2"], .72), shade(b["c2"], 1.35)
+    m = MOODS[i % 4]
+    photo = photo_for(key, photo_n if photo_n is not None else i + 1)
+    hero = "" if photo else HEROES[key](i % 13 + 2).replace("{c2}", b["c2"])
+    defs = DEFS.replace("{c2}", b["c2"]).replace("{c2d}", c2d).replace("{far}", m["far"]).replace("{glow}", m["glow"])
+    L = len(ad["h"])
+    hs = 88 if L < 20 else 76 if L < 28 else 66
+    page = PAGE.format(
+        c1=b["c1"], c2=b["c2"], c2d=c2d, c2l=c2l,
+        brand=html.escape(b["name"]), tagline=html.escape(b["tagline"]), h=headline(ad["h"]),
+        s=html.escape(ad["s"]), bullets="".join(f"<li>{html.escape(x)}</li>" for x in ad["b"]),
+        cta=html.escape(ad["cta"]), cs=30 if len(ad["cta"]) <= 22 else 25,
+        biz=html.escape(CFG["business_name"]), phone=html.escape(CFG["phone"]),
+        loc=html.escape(CFG.get("location") or CFG.get("website", "")), hs=hs, defs=defs, scene=scene(m), hero=hero,
+        photo=photo)
+    src = os.path.join(tempfile.mkdtemp(), "ad.html")
+    open(src, "w").write(page)
+    os.makedirs(os.path.dirname(png), exist_ok=True)
+    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                    "--window-size=1080,1080", f"--screenshot={png}", "file://" + src],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return png
+
+
 def main():
     only = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--only" else None
     chrome = find_chrome()
     out = os.path.join(ROOT, "images")
-    os.makedirs(out, exist_ok=True)
-    tmp = tempfile.mkdtemp()
     for key, ads in ADS.items():
         if key == "hashtags":
             continue
-        b = CFG["brands"][key]
-        c2d, c2l = shade(b["c2"], .72), shade(b["c2"], 1.35)
         for i, ad in enumerate(ads):
             name = f"{key}-{i + 1:02d}"
             if only and name != only:
                 continue
-            m = MOODS[i % 4]
-            photo = photo_for(key, i + 1)
-            hero = "" if photo else HEROES[key](i + 2).replace("{c2}", b["c2"])
-            defs = DEFS.replace("{c2}", b["c2"]).replace("{c2d}", c2d).replace("{far}", m["far"]).replace("{glow}", m["glow"])
-            L = len(ad["h"])
-            hs = 88 if L < 20 else 76 if L < 28 else 66
-            page = PAGE.format(
-                c1=b["c1"], c2=b["c2"], c2d=c2d, c2l=c2l,
-                brand=html.escape(b["name"]), tagline=html.escape(b["tagline"]), h=headline(ad["h"]),
-                s=html.escape(ad["s"]), bullets="".join(f"<li>{html.escape(x)}</li>" for x in ad["b"]),
-                cta=html.escape(ad["cta"]), cs=30 if len(ad["cta"]) <= 22 else 25,
-                biz=html.escape(CFG["business_name"]), phone=html.escape(CFG["phone"]),
-                loc=html.escape(CFG["location"]), hs=hs, defs=defs, scene=scene(m), hero=hero, photo=photo)
-            src = os.path.join(tmp, name + ".html")
-            open(src, "w").write(page)
-            png = os.path.join(out, name + ".png")
-            subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
-                            "--window-size=1080,1080", f"--screenshot={png}", "file://" + src],
-                           check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            render_ad(key, ad, i, os.path.join(out, name + ".png"), chrome)
             print("rendered", name)
 
 

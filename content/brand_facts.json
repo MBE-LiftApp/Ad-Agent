@@ -1,0 +1,108 @@
+{
+  "_note": "The AI copywriter may only use facts listed here. Add or correct facts at any time; the next Monday's ads will use them.",
+  "johnson": {
+    "products": [
+      "passenger lifts",
+      "home lifts",
+      "hospital bed and stretcher lifts",
+      "goods lifts",
+      "escalators and travelators"
+    ],
+    "facts": [
+      "Johnson Lifts has built lifts and escalators since 1963",
+      "Bhutan Professional Services brought Johnson Lifts to the Bhutanese market",
+      "Local Bhutanese installation and service technicians",
+      "Automatic Rescue Device (ARD) option brings the lift to the nearest floor during a power cut",
+      "Annual maintenance contracts (AMC) and lift modernisation"
+    ],
+    "audiences": [
+      "homeowners with elders",
+      "hotel and resort owners",
+      "hospitals and clinics",
+      "apartment builders and landlords",
+      "architects and contractors",
+      "offices and shopping complexes"
+    ]
+  },
+  "ais": {
+    "products": [
+      "system aluminium windows and doors",
+      "uPVC sliding windows",
+      "casement windows",
+      "tilt-and-turn windows",
+      "uPVC doors",
+      "toughened and acoustic glass options"
+    ],
+    "facts": [
+      "AIS Windows is from AIS (Asahi India Glass), one of India's leading glass companies",
+      "uPVC frames do not rot, swell or get termites and never need painting",
+      "Tight seals keep out cold drafts, rain, dust and noise",
+      "Made-to-measure with professional installation"
+    ],
+    "audiences": [
+      "homeowners in cold areas",
+      "people living near busy roads",
+      "hotels and homestays",
+      "new house builders",
+      "offices"
+    ]
+  },
+  "vk": {
+    "products": [
+      "smart touch switches",
+      "phone app control",
+      "geyser and heater timers",
+      "video door phones and cameras",
+      "smart locks",
+      "motorised curtains",
+      "scene lighting",
+      "door and motion sensors"
+    ],
+    "facts": [
+      "Control lights, fans, heaters and geysers from a phone",
+      "Schedules and timers save electricity",
+      "Can be planned into new houses or added to existing homes (site survey needed)"
+    ],
+    "audiences": [
+      "families",
+      "homestay and hotel owners",
+      "people who travel often",
+      "elders",
+      "offices and shops",
+      "new house builders"
+    ]
+  },
+  "hikoki": {
+    "products": [
+      "drills and drill drivers",
+      "impact drivers",
+      "rotary and demolition hammers",
+      "angle grinders",
+      "circular and mitre saws",
+      "planers and routers",
+      "garden tools",
+      "batteries and chargers"
+    ],
+    "facts": [
+      "HiKOKI was formerly Hitachi Power Tools",
+      "Japanese engineering",
+      "MultiVolt 36V batteries also run HiKOKI 18V tools",
+      "Brushless motor models available",
+      "Genuine products with manufacturer warranty and local after-sales support from Bhutan Professional Services"
+    ],
+    "audiences": [
+      "contractors and builders",
+      "carpenters and woodcarvers",
+      "fitters and electricians",
+      "farmers and gardeners",
+      "people starting a workshop"
+    ]
+  },
+  "company": {
+    "name": "Bhutan Professional Services",
+    "facts": [
+      "Engineering consulting and smart building solutions firm in Thimphu",
+      "Winner, Bhutan Best Brand Awards 2018"
+    ]
+  }
+}

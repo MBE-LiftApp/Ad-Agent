@@ -6,9 +6,59 @@
   "start_date": "2026-12-21",
   "post_time_note": "Posts go out every Monday at 9:00 AM Bhutan time (03:00 UTC). One post per brand, spaced 2 hours apart.",
   "brands": {
-    "johnson": {"name": "Johnson Lifts", "tagline": "Elevators & Escalators", "c1": "#0f2a4a", "c2": "#c9a227", "ink": "#ffffff"},
-    "ais": {"name": "AIS Windows", "tagline": "System Aluminium & uPVC Windows & Doors", "c1": "#0b5563", "c2": "#7fd1c7", "ink": "#ffffff"},
-    "vk": {"name": "V.K Industries", "tagline": "Smart Home Automation", "c1": "#2b1d5c", "c2": "#38c6f4", "ink": "#ffffff"},
-    "hikoki": {"name": "HiKOKI Power Tools", "tagline": "Formerly Hitachi Power Tools", "c1": "#123a2c", "c2": "#3fbf6f", "ink": "#ffffff"}
-  }
+    "johnson": {
+      "name": "Johnson Lifts",
+      "tagline": "Elevators & Escalators",
+      "c1": "#0f2a4a",
+      "c2": "#c9a227",
+      "ink": "#ffffff"
+    },
+    "ais": {
+      "name": "AIS Windows",
+      "tagline": "System Aluminium & uPVC Windows & Doors",
+      "c1": "#0b5563",
+      "c2": "#7fd1c7",
+      "ink": "#ffffff"
+    },
+    "vk": {
+      "name": "V.K Industries",
+      "tagline": "Smart Home Automation",
+      "c1": "#2b1d5c",
+      "c2": "#38c6f4",
+      "ink": "#ffffff"
+    },
+    "hikoki": {
+      "name": "HiKOKI Power Tools",
+      "tagline": "Formerly Hitachi Power Tools",
+      "c1": "#123a2c",
+      "c2": "#3fbf6f",
+      "ink": "#ffffff"
+    }
+  },
+  "boost": {
+    "enabled": true,
+    "monthly_budget_nu": 500,
+    "rotation": [
+      "johnson",
+      "ais",
+      "vk",
+      "hikoki"
+    ],
+    "boost_days": 1,
+    "account_currency": "INR",
+    "nu_per_account_currency_unit": 1,
+    "_currency_note": "Ngultrum is pegged 1:1 to INR. If your ad account is in USD, set account_currency to USD and nu_per_account_currency_unit to today's rate (about 88-90).",
+    "targeting": {
+      "countries": [
+        "BT"
+      ],
+      "cities": [],
+      "age_min": 25,
+      "age_max": 60
+    },
+    "_targeting_note": "Leave cities empty for all of Bhutan. To target towns, list Meta city keys, e.g. [{\"key\": \"<city key>\", \"radius\": 25, \"distance_unit\": \"kilometer\"}]."
+  },
+  "website": "www.bps.bt",
+  "email": "info@smartbuilding4u.com",
+  "address": "Paljor Lhundrupling Building, Flat No. 4, Changlam, Thimphu"
 }

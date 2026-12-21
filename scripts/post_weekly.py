@@ -6,10 +6,16 @@ week 1 uses ad 01, week 2 uses ad 02 ... after week 13 it starts again at 01.
 
 Environment variables (store them as GitHub Actions secrets):
   FB_PAGE_ID      Facebook Page id
-  FB_PAGE_TOKEN   long-lived Page access token (pages_manage_posts, pages_read_engagement,
+  FB_PAGE_TOKEN   system-user token (recommended) or long-lived Page access token (pages_manage_posts, pages_read_engagement,
                   instagram_basic, instagram_content_publish)
   IG_USER_ID      optional: Instagram professional account id linked to the Page
+  META_AD_ACCOUNT_ID  optional: ad account id (digits only) to turn on weekly paid boosts
+  META_ADS_TOKEN      token with ads_management for that ad account (system user token is best)
   DRY_RUN=1       print what would be posted without posting
+
+Boosting: one brand per week (config "boost" -> "rotation") gets its new post boosted.
+The monthly budget is split across the Mondays in the current month, so spend never
+exceeds "monthly_budget_nu".
 
 Usage: python3 scripts/post_weekly.py --brand johnson|ais|vk|hikoki|all [--week N]
 """
@@ -32,11 +38,27 @@ def build_caption(brand, ad):
     contact = f"📞 {CFG['phone']}"
     if CFG.get("whatsapp"):
         contact += f" | WhatsApp {CFG['whatsapp']}"
-    return (f"{ad['cap']}\n\n👉 {ad['cta']}\n{contact}\n📍 {CFG['business_name']}, {CFG['location']}"
-            f"\n\n{ADS['hashtags'][brand]}")
+    lines = [f"{ad['cap']}", "", f"👉 {ad['cta']}", contact]
+    if CFG.get("location"):
+        lines.append(f"📍 {CFG['business_name']}, {CFG.get('address') or CFG['location']}")
+    else:
+        lines.append(f"🏢 {CFG['business_name']}")
+    if CFG.get("website"):
+        lines.append(f"🌐 {CFG['website']}")
+    if CFG.get("email"):
+        lines.append(f"✉️ {CFG['email']}")
+    return "\n".join(lines) + f"\n\n{ADS['hashtags'][brand]}"
 
 
 def pick(brand, week):
+    """This week's AI-written ad if there is one, otherwise the library rotation."""
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6))).date()
+    monday = today - datetime.timedelta(days=today.weekday())
+    gen = os.path.join(ROOT, "content", "generated", f"week-{monday.isoformat()}.json")
+    if os.path.exists(gen):
+        for ad in json.load(open(gen)).get("ads", []):
+            if ad.get("brand") == brand:
+                return "new", ad
     ads = ADS[brand]
     idx = (week - 1) % len(ads)
     return idx + 1, ads[idx]
@@ -50,19 +72,33 @@ def check(r):
 
 def post(brand, week):
     n, ad = pick(brand, week)
-    img = os.path.join(ROOT, "images", f"{brand}-{n:02d}.png")
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import render
+    img = os.path.join(ROOT, "images", "this-week", f"{brand}.png")
+    render.render_ad(brand, ad, week - 1, img, photo_n=None if n == "new" else n)
     caption = build_caption(brand, ad)
-    print(f"== {brand} week {week} -> ad {n:02d} ({img})\n{caption}\n")
+    label = "new AI-written ad" if n == "new" else f"library ad {n:02d}"
+    print(f"== {brand} week {week} -> {label} ({img})\n{caption}\n")
+    plan = boost_plan(brand, week)
+    if plan:
+        print(f"Boost planned: {plan['nu']} Nu ({plan['amount_minor'] / 100:.2f} {plan['currency']}) "
+              f"for {plan['days']} day(s), targeting {plan['targeting']}\n")
     if os.environ.get("DRY_RUN"):
         return
     import requests
     token, page = os.environ["FB_PAGE_TOKEN"], os.environ["FB_PAGE_ID"]
+    # FB_PAGE_TOKEN may be a system-user token: swap it for the Page's own token if we can.
+    pt = requests.get(f"{GRAPH}/{page}", params={"fields": "access_token", "access_token": token}, timeout=60)
+    if pt.ok and pt.json().get("access_token"):
+        token = pt.json()["access_token"]
 
     with open(img, "rb") as f:
         res = check(requests.post(f"{GRAPH}/{page}/photos", data={"caption": caption, "access_token": token},
                                   files={"source": f}, timeout=120))
     photo_id = res.get("id")
     print("Facebook posted:", res)
+    if plan:
+        boost(res.get("post_id") or f"{page}_{photo_id}", plan, brand, week, n if n != "new" else "AI")
 
     ig = os.environ.get("IG_USER_ID")
     if not ig:
@@ -80,6 +116,58 @@ def post(brand, week):
         time.sleep(6)
     print("Instagram posted:", check(requests.post(f"{GRAPH}/{ig}/media_publish",
                                                     data={"creation_id": c["id"], "access_token": token}, timeout=60)))
+
+
+def mondays_in_month(d):
+    first = d.replace(day=1)
+    nxt = (first + datetime.timedelta(days=32)).replace(day=1)
+    return sum(1 for k in range((nxt - first).days) if (first + datetime.timedelta(days=k)).weekday() == 0)
+
+
+def boost_plan(brand, week):
+    """Return the boost settings if this brand is the one boosted this week, else None."""
+    b = CFG.get("boost") or {}
+    if not b.get("enabled"):
+        return None
+    if not os.environ.get("DRY_RUN") and not os.environ.get("META_AD_ACCOUNT_ID"):
+        return None
+    rot = b["rotation"]
+    if rot[(week - 1) % len(rot)] != brand:
+        return None
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6))).date()
+    nu = int(b["monthly_budget_nu"] // mondays_in_month(today))
+    amount = nu / float(b.get("nu_per_account_currency_unit", 1))
+    t = b["targeting"]
+    geo = {"cities": t["cities"]} if t.get("cities") else {"countries": t.get("countries", ["BT"])}
+    targeting = {"geo_locations": geo, "age_min": t.get("age_min", 18), "age_max": t.get("age_max", 65),
+                 "publisher_platforms": ["facebook"],
+                 "targeting_automation": {"advantage_audience": 0}}
+    return dict(nu=nu, amount_minor=int(round(amount * 100)), currency=b.get("account_currency", "INR"),
+                days=int(b.get("boost_days", 1)), targeting=targeting)
+
+
+def boost(post_id, plan, brand, week, n):
+    import requests
+    act = "act_" + os.environ["META_AD_ACCOUNT_ID"].replace("act_", "")
+    tok = os.environ.get("META_ADS_TOKEN") or os.environ["FB_PAGE_TOKEN"]
+    label = f"Weekly boost W{week} {brand}-{n}"
+    start = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=10)
+    end = start + datetime.timedelta(days=plan["days"])
+    camp = check(requests.post(f"{GRAPH}/{act}/campaigns", data={
+        "name": label, "objective": "OUTCOME_ENGAGEMENT", "status": "ACTIVE",
+        "special_ad_categories": "[]", "is_adset_budget_sharing_enabled": "false", "access_token": tok}, timeout=60))
+    adset = check(requests.post(f"{GRAPH}/{act}/adsets", data={
+        "name": label, "campaign_id": camp["id"], "lifetime_budget": plan["amount_minor"],
+        "start_time": start.isoformat(), "end_time": end.isoformat(),
+        "billing_event": "IMPRESSIONS", "optimization_goal": "POST_ENGAGEMENT", "destination_type": "ON_POST",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "targeting": json.dumps(plan["targeting"]),
+        "status": "ACTIVE", "access_token": tok}, timeout=60))
+    creative = check(requests.post(f"{GRAPH}/{act}/adcreatives", data={
+        "name": label, "object_story_id": post_id, "access_token": tok}, timeout=60))
+    ad = check(requests.post(f"{GRAPH}/{act}/ads", data={
+        "name": label, "adset_id": adset["id"], "creative": json.dumps({"creative_id": creative["id"]}),
+        "status": "ACTIVE", "access_token": tok}, timeout=60))
+    print(f"Boost started: {plan['nu']} Nu for {plan['days']} day(s), ad {ad['id']}")
 
 
 def main():
