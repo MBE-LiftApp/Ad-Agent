@@ -1,0 +1,14 @@
+{
+  "business_name": "Bhutan Professional Services",
+  "phone": "+975 17 86 01 97",
+  "whatsapp": "+975 17 86 01 97",
+  "location": "Thimphu, Bhutan",
+  "start_date": "2026-12-21",
+  "post_time_note": "Posts go out every Monday at 9:00 AM Bhutan time (03:00 UTC). One post per brand, spaced 2 hours apart.",
+  "brands": {
+    "johnson": {"name": "Johnson Lifts", "tagline": "Elevators & Escalators", "c1": "#0f2a4a", "c2": "#c9a227", "ink": "#ffffff"},
+    "ais": {"name": "AIS Windows", "tagline": "System Aluminium & uPVC Windows & Doors", "c1": "#0b5563", "c2": "#7fd1c7", "ink": "#ffffff"},
+    "vk": {"name": "V.K Industries", "tagline": "Smart Home Automation", "c1": "#2b1d5c", "c2": "#38c6f4", "ink": "#ffffff"},
+    "hikoki": {"name": "HiKOKI Power Tools", "tagline": "Formerly Hitachi Power Tools", "c1": "#123a2c", "c2": "#3fbf6f", "ink": "#ffffff"}
+  }
+}
