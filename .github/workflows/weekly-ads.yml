@@ -1,0 +1,47 @@
+name: Weekly social ads
+
+on:
+  schedule:
+    # Every Monday, Bhutan time (UTC+6). One brand every 2 hours.
+    - cron: "7 3 * * 1"   # 09:07 BTT  Johnson Lifts
+    - cron: "7 5 * * 1"   # 11:07 BTT  AIS Windows
+    - cron: "7 7 * * 1"   # 13:07 BTT  V.K Industries home automation
+    - cron: "7 9 * * 1"   # 15:07 BTT  HiKOKI
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: "johnson, ais, vk, hikoki or all"
+        default: "all"
+      dry_run:
+        description: "1 = preview only, nothing is posted"
+        default: "1"
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Pick brand
+        id: b
+        run: |
+          case "${{ github.event.schedule }}" in
+            "7 3 * * 1") echo "brand=johnson" >> "$GITHUB_OUTPUT" ;;
+            "7 5 * * 1") echo "brand=ais" >> "$GITHUB_OUTPUT" ;;
+            "7 7 * * 1") echo "brand=vk" >> "$GITHUB_OUTPUT" ;;
+            "7 9 * * 1") echo "brand=hikoki" >> "$GITHUB_OUTPUT" ;;
+            *) echo "brand=${{ github.event.inputs.brand || 'all' }}" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - name: Render ad images with current contact details
+        run: python3 scripts/render.py
+      - name: Post this week's ad
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == '1' && '1' || '' }}
+        run: python3 scripts/post_weekly.py --brand "${{ steps.b.outputs.brand }}"
+
