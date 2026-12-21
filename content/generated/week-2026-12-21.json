@@ -1,0 +1,58 @@
+{
+  "week_of": "2026-12-21",
+  "model": "claude-opus-5-5",
+  "ads": [
+    {
+      "brand": "johnson",
+      "theme": "year-end design planning",
+      "h": "Drawing up plans for 2027?",
+      "s": "Plan the lift at the design stage for a smoother build and a better building.",
+      "b": [
+        "Building lifts since 1963",
+        "Local Bhutanese technicians",
+        "ARD option for power cuts"
+      ],
+      "cta": "Book a design consultation",
+      "cap": "Kuzuzangpo la! December is when many architects, contractors and builders sit down to plan next year's projects. A lift is much easier to plan into the drawings now than to add later. Bhutan Professional Services brought Johnson Lifts to Bhutan, with passenger, home, goods and hospital lifts, and local Bhutanese technicians for installation and service. Talk to us while your plans are still on paper."
+    },
+    {
+      "brand": "ais",
+      "theme": "winter install before Losar",
+      "h": "New windows before Losar",
+      "s": "Dry winter days are a good time to fit made-to-measure uPVC windows.",
+      "b": [
+        "Made-to-measure fit",
+        "Professional installation",
+        "No rot, swelling or termites"
+      ],
+      "cta": "Book a site visit",
+      "cap": "Kuzuzangpo la! The dry December weather is a good time to replace old windows, so your home is ready to welcome family for Losar. AIS uPVC windows and doors are made to measure and professionally installed, with tight seals against cold, dust and noise. The frames never need painting and do not rot, swell or get termites. Book a site visit and we will measure your home."
+    },
+    {
+      "brand": "vk",
+      "theme": "elders night safety sensors",
+      "h": "Long nights, safer steps",
+      "s": "Motion sensors light the way for Apa and Ama on dark winter evenings.",
+      "b": [
+        "Motion sensor lighting",
+        "Scene lighting at one touch",
+        "Control lights from a phone"
+      ],
+      "cta": "Book a home demo",
+      "cap": "Kuzuzangpo la! December brings the longest nights of the year, and dark corridors and stairs can be hard for Apa and Ama. With V.K Industries home automation, motion sensors can switch lights on as they walk, and you can control lights from your phone too. It can be added to existing homes after a site survey. Book a demo and see how it works."
+    },
+    {
+      "brand": "hikoki",
+      "theme": "short winter workdays",
+      "h": "Short days? Work faster.",
+      "s": "Cordless HiKOKI tools help crews finish more before the winter sun sets.",
+      "b": [
+        "MultiVolt 36V runs 18V tools",
+        "Brushless models available",
+        "Local after-sales support"
+      ],
+      "cta": "Call us for a tool demo",
+      "cap": "Kuzuzangpo la! Winter is busy building season, but the days are short and the light goes early. HiKOKI cordless drills, impact drivers and saws, with Japanese engineering, help contractors and fitters get more done in each working day. MultiVolt 36V batteries also run HiKOKI 18V tools, and genuine products come with local after-sales support from Bhutan Professional Services. Call us for a demo."
+    }
+  ]
+}
