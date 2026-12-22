@@ -28,6 +28,22 @@ GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v24.0")
 BRANDS = ["johnson", "ais", "vk", "hikoki"]
 
 
+def brand_for_day(week, weekday):
+    """Monday-Thursday: one brand a day. The order shifts by one day each week,
+    so every brand takes every weekday in turn (week 1: Mon Johnson, week 2: Mon AIS, ...)."""
+    if weekday > 3:
+        return None
+    return BRANDS[(weekday + week - 1) % len(BRANDS)]
+
+
+def brand_for_today(week):
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6))).date()
+    start = CFG.get("daily_posting_from")
+    if start and today < datetime.date.fromisoformat(start):
+        return None
+    return brand_for_day(week, today.weekday())
+
+
 def current_week():
     start = datetime.date.fromisoformat(CFG["start_date"])
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6))).date()  # Bhutan time
@@ -172,11 +188,20 @@ def boost(post_id, plan, brand, week, n):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--brand", default="all", choices=BRANDS + ["all"])
+    ap.add_argument("--brand", default="all", choices=BRANDS + ["all", "today"],
+                    help="'today' = the brand scheduled for today (Mon-Thu rotation)")
     ap.add_argument("--week", type=int, default=None)
     a = ap.parse_args()
     week = a.week or current_week()
-    for b in (BRANDS if a.brand == "all" else [a.brand]):
+    if a.brand == "today":
+        b = brand_for_today(week)
+        if not b:
+            print("No post scheduled today (posts run Monday to Thursday).")
+            return
+        brands = [b]
+    else:
+        brands = BRANDS if a.brand == "all" else [a.brand]
+    for b in brands:
         post(b, week)
 
 

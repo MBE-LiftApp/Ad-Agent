@@ -1,209 +1,206 @@
-week,monday,brand,ad,headline,image
-1,2026-12-21 09:07 BTT,johnson,01,Rise above Thimphu's hills,images/johnson-01.png
-1,2026-12-21 11:07 BTT,ais,01,Keep winter outside,images/ais-01.png
-1,2026-12-21 13:07 BTT,vk,01,Control your home from your phone,images/vk-01.png
-1,2026-12-21 15:07 BTT,hikoki,01,Built for Bhutan's builders,images/hikoki-01.png
-2,2026-12-28 09:07 BTT,johnson,02,Take care of Apa and Ama,images/johnson-02.png
-2,2026-12-28 11:07 BTT,ais,02,Monsoon-proof your home,images/ais-02.png
-2,2026-12-28 13:07 BTT,vk,02,Wake up to hot water,images/vk-02.png
-2,2026-12-28 15:07 BTT,hikoki,02,36V power. No cord.,images/hikoki-02.png
-3,2027-01-04 09:07 BTT,johnson,03,Power cut? No panic.,images/johnson-03.png
-3,2027-01-04 11:07 BTT,ais,03,"Peace and quiet, finally",images/ais-03.png
-3,2027-01-04 13:07 BTT,vk,03,Come home to a warm room,images/vk-03.png
-3,2027-01-04 15:07 BTT,hikoki,03,Concrete? No problem.,images/hikoki-03.png
-4,2027-01-11 09:07 BTT,johnson,04,Guests notice the lift first,images/johnson-04.png
-4,2027-01-11 11:07 BTT,ais,04,Dust stays outside,images/ais-04.png
-4,2027-01-11 13:07 BTT,vk,04,See who's at the door,images/vk-04.png
-4,2027-01-11 15:07 BTT,hikoki,04,For the art of Bhutanese woodwork,images/hikoki-04.png
-5,2027-01-18 09:07 BTT,johnson,05,Hospitals need lifts that never quit,images/johnson-05.png
-5,2027-01-18 11:07 BTT,ais,05,Strong. Safe. Secure.,images/ais-05.png
-5,2027-01-18 13:07 BTT,vk,05,Away for a tshechu?,images/vk-05.png
-5,2027-01-18 15:07 BTT,hikoki,05,"Grind, cut, polish",images/hikoki-05.png
-6,2027-01-25 09:07 BTT,johnson,06,Building in Gelephu?,images/johnson-06.png
-6,2027-01-25 11:07 BTT,ais,06,No painting. No polishing.,images/ais-06.png
-6,2027-01-25 13:07 BTT,vk,06,One touch. Perfect mood.,images/vk-06.png
-6,2027-01-25 15:07 BTT,hikoki,06,Brushless = longer life,images/hikoki-06.png
-7,2027-02-01 09:07 BTT,johnson,07,Moving goods? Lift smarter.,images/johnson-07.png
-7,2027-02-01 11:07 BTT,ais,07,Big views of the mountains,images/ais-07.png
-7,2027-02-01 13:07 BTT,vk,07,Curtains that open with the sun,images/vk-07.png
-7,2027-02-01 15:07 BTT,hikoki,07,Drive screws all day,images/hikoki-07.png
-8,2027-02-08 09:07 BTT,johnson,08,Your lift deserves a check-up,images/johnson-08.png
-8,2027-02-08 11:07 BTT,ais,08,Designs for every home,images/ais-08.png
-8,2027-02-08 13:07 BTT,vk,08,"Smart homestays, happy guests",images/vk-08.png
-8,2027-02-08 15:07 BTT,hikoki,08,Farm and garden ready,images/hikoki-08.png
-9,2027-02-15 09:07 BTT,johnson,09,Old lift? Give it a new life.,images/johnson-09.png
-9,2027-02-15 11:07 BTT,ais,09,Save energy every month,images/ais-09.png
-9,2027-02-15 13:07 BTT,vk,09,"Smart locks, no lost keys",images/vk-09.png
-9,2027-02-15 15:07 BTT,hikoki,09,Genuine tools. Genuine warranty.,images/hikoki-09.png
-10,2027-02-22 09:07 BTT,johnson,10,Accessible for everyone,images/johnson-10.png
-10,2027-02-22 11:07 BTT,ais,10,Building new? Plan windows right.,images/ais-10.png
-10,2027-02-22 13:07 BTT,vk,10,Cut wasted electricity,images/vk-10.png
-10,2027-02-22 15:07 BTT,hikoki,10,"Cut straight, cut fast",images/hikoki-10.png
-11,2027-03-01 09:07 BTT,johnson,11,Escalators for busy places,images/johnson-11.png
-11,2027-03-01 11:07 BTT,ais,11,Hotels that guests remember,images/ais-11.png
-11,2027-03-01 13:07 BTT,vk,11,Talk to your home,images/vk-11.png
-11,2027-03-01 15:07 BTT,hikoki,11,Starting your own workshop?,images/hikoki-11.png
-12,2027-03-08 09:07 BTT,johnson,12,Trusted for over 60 years,images/johnson-12.png
-12,2027-03-08 11:07 BTT,ais,12,Upgrade without the mess,images/ais-12.png
-12,2027-03-08 13:07 BTT,vk,12,Planning a new house?,images/vk-12.png
-12,2027-03-08 15:07 BTT,hikoki,12,Service & spares in Bhutan,images/hikoki-12.png
-13,2027-03-15 09:07 BTT,johnson,13,Apartments sell faster with a lift,images/johnson-13.png
-13,2027-03-15 11:07 BTT,ais,13,Glass expertise you can trust,images/ais-13.png
-13,2027-03-15 13:07 BTT,vk,13,Smart offices work better,images/vk-13.png
-13,2027-03-15 15:07 BTT,hikoki,13,Tough tools for tough terrain,images/hikoki-13.png
-14,2027-03-22 09:07 BTT,johnson,01,Rise above Thimphu's hills,images/johnson-01.png
-14,2027-03-22 11:07 BTT,ais,01,Keep winter outside,images/ais-01.png
-14,2027-03-22 13:07 BTT,vk,01,Control your home from your phone,images/vk-01.png
-14,2027-03-22 15:07 BTT,hikoki,01,Built for Bhutan's builders,images/hikoki-01.png
-15,2027-03-29 09:07 BTT,johnson,02,Take care of Apa and Ama,images/johnson-02.png
-15,2027-03-29 11:07 BTT,ais,02,Monsoon-proof your home,images/ais-02.png
-15,2027-03-29 13:07 BTT,vk,02,Wake up to hot water,images/vk-02.png
-15,2027-03-29 15:07 BTT,hikoki,02,36V power. No cord.,images/hikoki-02.png
-16,2027-04-05 09:07 BTT,johnson,03,Power cut? No panic.,images/johnson-03.png
-16,2027-04-05 11:07 BTT,ais,03,"Peace and quiet, finally",images/ais-03.png
-16,2027-04-05 13:07 BTT,vk,03,Come home to a warm room,images/vk-03.png
-16,2027-04-05 15:07 BTT,hikoki,03,Concrete? No problem.,images/hikoki-03.png
-17,2027-04-12 09:07 BTT,johnson,04,Guests notice the lift first,images/johnson-04.png
-17,2027-04-12 11:07 BTT,ais,04,Dust stays outside,images/ais-04.png
-17,2027-04-12 13:07 BTT,vk,04,See who's at the door,images/vk-04.png
-17,2027-04-12 15:07 BTT,hikoki,04,For the art of Bhutanese woodwork,images/hikoki-04.png
-18,2027-04-19 09:07 BTT,johnson,05,Hospitals need lifts that never quit,images/johnson-05.png
-18,2027-04-19 11:07 BTT,ais,05,Strong. Safe. Secure.,images/ais-05.png
-18,2027-04-19 13:07 BTT,vk,05,Away for a tshechu?,images/vk-05.png
-18,2027-04-19 15:07 BTT,hikoki,05,"Grind, cut, polish",images/hikoki-05.png
-19,2027-04-26 09:07 BTT,johnson,06,Building in Gelephu?,images/johnson-06.png
-19,2027-04-26 11:07 BTT,ais,06,No painting. No polishing.,images/ais-06.png
-19,2027-04-26 13:07 BTT,vk,06,One touch. Perfect mood.,images/vk-06.png
-19,2027-04-26 15:07 BTT,hikoki,06,Brushless = longer life,images/hikoki-06.png
-20,2027-05-03 09:07 BTT,johnson,07,Moving goods? Lift smarter.,images/johnson-07.png
-20,2027-05-03 11:07 BTT,ais,07,Big views of the mountains,images/ais-07.png
-20,2027-05-03 13:07 BTT,vk,07,Curtains that open with the sun,images/vk-07.png
-20,2027-05-03 15:07 BTT,hikoki,07,Drive screws all day,images/hikoki-07.png
-21,2027-05-10 09:07 BTT,johnson,08,Your lift deserves a check-up,images/johnson-08.png
-21,2027-05-10 11:07 BTT,ais,08,Designs for every home,images/ais-08.png
-21,2027-05-10 13:07 BTT,vk,08,"Smart homestays, happy guests",images/vk-08.png
-21,2027-05-10 15:07 BTT,hikoki,08,Farm and garden ready,images/hikoki-08.png
-22,2027-05-17 09:07 BTT,johnson,09,Old lift? Give it a new life.,images/johnson-09.png
-22,2027-05-17 11:07 BTT,ais,09,Save energy every month,images/ais-09.png
-22,2027-05-17 13:07 BTT,vk,09,"Smart locks, no lost keys",images/vk-09.png
-22,2027-05-17 15:07 BTT,hikoki,09,Genuine tools. Genuine warranty.,images/hikoki-09.png
-23,2027-05-24 09:07 BTT,johnson,10,Accessible for everyone,images/johnson-10.png
-23,2027-05-24 11:07 BTT,ais,10,Building new? Plan windows right.,images/ais-10.png
-23,2027-05-24 13:07 BTT,vk,10,Cut wasted electricity,images/vk-10.png
-23,2027-05-24 15:07 BTT,hikoki,10,"Cut straight, cut fast",images/hikoki-10.png
-24,2027-05-31 09:07 BTT,johnson,11,Escalators for busy places,images/johnson-11.png
-24,2027-05-31 11:07 BTT,ais,11,Hotels that guests remember,images/ais-11.png
-24,2027-05-31 13:07 BTT,vk,11,Talk to your home,images/vk-11.png
-24,2027-05-31 15:07 BTT,hikoki,11,Starting your own workshop?,images/hikoki-11.png
-25,2027-06-07 09:07 BTT,johnson,12,Trusted for over 60 years,images/johnson-12.png
-25,2027-06-07 11:07 BTT,ais,12,Upgrade without the mess,images/ais-12.png
-25,2027-06-07 13:07 BTT,vk,12,Planning a new house?,images/vk-12.png
-25,2027-06-07 15:07 BTT,hikoki,12,Service & spares in Bhutan,images/hikoki-12.png
-26,2027-06-14 09:07 BTT,johnson,13,Apartments sell faster with a lift,images/johnson-13.png
-26,2027-06-14 11:07 BTT,ais,13,Glass expertise you can trust,images/ais-13.png
-26,2027-06-14 13:07 BTT,vk,13,Smart offices work better,images/vk-13.png
-26,2027-06-14 15:07 BTT,hikoki,13,Tough tools for tough terrain,images/hikoki-13.png
-27,2027-06-21 09:07 BTT,johnson,01,Rise above Thimphu's hills,images/johnson-01.png
-27,2027-06-21 11:07 BTT,ais,01,Keep winter outside,images/ais-01.png
-27,2027-06-21 13:07 BTT,vk,01,Control your home from your phone,images/vk-01.png
-27,2027-06-21 15:07 BTT,hikoki,01,Built for Bhutan's builders,images/hikoki-01.png
-28,2027-06-28 09:07 BTT,johnson,02,Take care of Apa and Ama,images/johnson-02.png
-28,2027-06-28 11:07 BTT,ais,02,Monsoon-proof your home,images/ais-02.png
-28,2027-06-28 13:07 BTT,vk,02,Wake up to hot water,images/vk-02.png
-28,2027-06-28 15:07 BTT,hikoki,02,36V power. No cord.,images/hikoki-02.png
-29,2027-07-05 09:07 BTT,johnson,03,Power cut? No panic.,images/johnson-03.png
-29,2027-07-05 11:07 BTT,ais,03,"Peace and quiet, finally",images/ais-03.png
-29,2027-07-05 13:07 BTT,vk,03,Come home to a warm room,images/vk-03.png
-29,2027-07-05 15:07 BTT,hikoki,03,Concrete? No problem.,images/hikoki-03.png
-30,2027-07-12 09:07 BTT,johnson,04,Guests notice the lift first,images/johnson-04.png
-30,2027-07-12 11:07 BTT,ais,04,Dust stays outside,images/ais-04.png
-30,2027-07-12 13:07 BTT,vk,04,See who's at the door,images/vk-04.png
-30,2027-07-12 15:07 BTT,hikoki,04,For the art of Bhutanese woodwork,images/hikoki-04.png
-31,2027-07-19 09:07 BTT,johnson,05,Hospitals need lifts that never quit,images/johnson-05.png
-31,2027-07-19 11:07 BTT,ais,05,Strong. Safe. Secure.,images/ais-05.png
-31,2027-07-19 13:07 BTT,vk,05,Away for a tshechu?,images/vk-05.png
-31,2027-07-19 15:07 BTT,hikoki,05,"Grind, cut, polish",images/hikoki-05.png
-32,2027-07-26 09:07 BTT,johnson,06,Building in Gelephu?,images/johnson-06.png
-32,2027-07-26 11:07 BTT,ais,06,No painting. No polishing.,images/ais-06.png
-32,2027-07-26 13:07 BTT,vk,06,One touch. Perfect mood.,images/vk-06.png
-32,2027-07-26 15:07 BTT,hikoki,06,Brushless = longer life,images/hikoki-06.png
-33,2027-08-02 09:07 BTT,johnson,07,Moving goods? Lift smarter.,images/johnson-07.png
-33,2027-08-02 11:07 BTT,ais,07,Big views of the mountains,images/ais-07.png
-33,2027-08-02 13:07 BTT,vk,07,Curtains that open with the sun,images/vk-07.png
-33,2027-08-02 15:07 BTT,hikoki,07,Drive screws all day,images/hikoki-07.png
-34,2027-08-09 09:07 BTT,johnson,08,Your lift deserves a check-up,images/johnson-08.png
-34,2027-08-09 11:07 BTT,ais,08,Designs for every home,images/ais-08.png
-34,2027-08-09 13:07 BTT,vk,08,"Smart homestays, happy guests",images/vk-08.png
-34,2027-08-09 15:07 BTT,hikoki,08,Farm and garden ready,images/hikoki-08.png
-35,2027-08-16 09:07 BTT,johnson,09,Old lift? Give it a new life.,images/johnson-09.png
-35,2027-08-16 11:07 BTT,ais,09,Save energy every month,images/ais-09.png
-35,2027-08-16 13:07 BTT,vk,09,"Smart locks, no lost keys",images/vk-09.png
-35,2027-08-16 15:07 BTT,hikoki,09,Genuine tools. Genuine warranty.,images/hikoki-09.png
-36,2027-08-23 09:07 BTT,johnson,10,Accessible for everyone,images/johnson-10.png
-36,2027-08-23 11:07 BTT,ais,10,Building new? Plan windows right.,images/ais-10.png
-36,2027-08-23 13:07 BTT,vk,10,Cut wasted electricity,images/vk-10.png
-36,2027-08-23 15:07 BTT,hikoki,10,"Cut straight, cut fast",images/hikoki-10.png
-37,2027-08-30 09:07 BTT,johnson,11,Escalators for busy places,images/johnson-11.png
-37,2027-08-30 11:07 BTT,ais,11,Hotels that guests remember,images/ais-11.png
-37,2027-08-30 13:07 BTT,vk,11,Talk to your home,images/vk-11.png
-37,2027-08-30 15:07 BTT,hikoki,11,Starting your own workshop?,images/hikoki-11.png
-38,2027-09-06 09:07 BTT,johnson,12,Trusted for over 60 years,images/johnson-12.png
-38,2027-09-06 11:07 BTT,ais,12,Upgrade without the mess,images/ais-12.png
-38,2027-09-06 13:07 BTT,vk,12,Planning a new house?,images/vk-12.png
-38,2027-09-06 15:07 BTT,hikoki,12,Service & spares in Bhutan,images/hikoki-12.png
-39,2027-09-13 09:07 BTT,johnson,13,Apartments sell faster with a lift,images/johnson-13.png
-39,2027-09-13 11:07 BTT,ais,13,Glass expertise you can trust,images/ais-13.png
-39,2027-09-13 13:07 BTT,vk,13,Smart offices work better,images/vk-13.png
-39,2027-09-13 15:07 BTT,hikoki,13,Tough tools for tough terrain,images/hikoki-13.png
-40,2027-09-20 09:07 BTT,johnson,01,Rise above Thimphu's hills,images/johnson-01.png
-40,2027-09-20 11:07 BTT,ais,01,Keep winter outside,images/ais-01.png
-40,2027-09-20 13:07 BTT,vk,01,Control your home from your phone,images/vk-01.png
-40,2027-09-20 15:07 BTT,hikoki,01,Built for Bhutan's builders,images/hikoki-01.png
-41,2027-09-27 09:07 BTT,johnson,02,Take care of Apa and Ama,images/johnson-02.png
-41,2027-09-27 11:07 BTT,ais,02,Monsoon-proof your home,images/ais-02.png
-41,2027-09-27 13:07 BTT,vk,02,Wake up to hot water,images/vk-02.png
-41,2027-09-27 15:07 BTT,hikoki,02,36V power. No cord.,images/hikoki-02.png
-42,2027-10-04 09:07 BTT,johnson,03,Power cut? No panic.,images/johnson-03.png
-42,2027-10-04 11:07 BTT,ais,03,"Peace and quiet, finally",images/ais-03.png
-42,2027-10-04 13:07 BTT,vk,03,Come home to a warm room,images/vk-03.png
-42,2027-10-04 15:07 BTT,hikoki,03,Concrete? No problem.,images/hikoki-03.png
-43,2027-10-11 09:07 BTT,johnson,04,Guests notice the lift first,images/johnson-04.png
-43,2027-10-11 11:07 BTT,ais,04,Dust stays outside,images/ais-04.png
-43,2027-10-11 13:07 BTT,vk,04,See who's at the door,images/vk-04.png
-43,2027-10-11 15:07 BTT,hikoki,04,For the art of Bhutanese woodwork,images/hikoki-04.png
-44,2027-10-18 09:07 BTT,johnson,05,Hospitals need lifts that never quit,images/johnson-05.png
-44,2027-10-18 11:07 BTT,ais,05,Strong. Safe. Secure.,images/ais-05.png
-44,2027-10-18 13:07 BTT,vk,05,Away for a tshechu?,images/vk-05.png
-44,2027-10-18 15:07 BTT,hikoki,05,"Grind, cut, polish",images/hikoki-05.png
-45,2027-10-25 09:07 BTT,johnson,06,Building in Gelephu?,images/johnson-06.png
-45,2027-10-25 11:07 BTT,ais,06,No painting. No polishing.,images/ais-06.png
-45,2027-10-25 13:07 BTT,vk,06,One touch. Perfect mood.,images/vk-06.png
-45,2027-10-25 15:07 BTT,hikoki,06,Brushless = longer life,images/hikoki-06.png
-46,2027-11-01 09:07 BTT,johnson,07,Moving goods? Lift smarter.,images/johnson-07.png
-46,2027-11-01 11:07 BTT,ais,07,Big views of the mountains,images/ais-07.png
-46,2027-11-01 13:07 BTT,vk,07,Curtains that open with the sun,images/vk-07.png
-46,2027-11-01 15:07 BTT,hikoki,07,Drive screws all day,images/hikoki-07.png
-47,2027-11-08 09:07 BTT,johnson,08,Your lift deserves a check-up,images/johnson-08.png
-47,2027-11-08 11:07 BTT,ais,08,Designs for every home,images/ais-08.png
-47,2027-11-08 13:07 BTT,vk,08,"Smart homestays, happy guests",images/vk-08.png
-47,2027-11-08 15:07 BTT,hikoki,08,Farm and garden ready,images/hikoki-08.png
-48,2027-11-15 09:07 BTT,johnson,09,Old lift? Give it a new life.,images/johnson-09.png
-48,2027-11-15 11:07 BTT,ais,09,Save energy every month,images/ais-09.png
-48,2027-11-15 13:07 BTT,vk,09,"Smart locks, no lost keys",images/vk-09.png
-48,2027-11-15 15:07 BTT,hikoki,09,Genuine tools. Genuine warranty.,images/hikoki-09.png
-49,2027-11-22 09:07 BTT,johnson,10,Accessible for everyone,images/johnson-10.png
-49,2027-11-22 11:07 BTT,ais,10,Building new? Plan windows right.,images/ais-10.png
-49,2027-11-22 13:07 BTT,vk,10,Cut wasted electricity,images/vk-10.png
-49,2027-11-22 15:07 BTT,hikoki,10,"Cut straight, cut fast",images/hikoki-10.png
-50,2027-11-29 09:07 BTT,johnson,11,Escalators for busy places,images/johnson-11.png
-50,2027-11-29 11:07 BTT,ais,11,Hotels that guests remember,images/ais-11.png
-50,2027-11-29 13:07 BTT,vk,11,Talk to your home,images/vk-11.png
-50,2027-11-29 15:07 BTT,hikoki,11,Starting your own workshop?,images/hikoki-11.png
-51,2027-12-06 09:07 BTT,johnson,12,Trusted for over 60 years,images/johnson-12.png
-51,2027-12-06 11:07 BTT,ais,12,Upgrade without the mess,images/ais-12.png
-51,2027-12-06 13:07 BTT,vk,12,Planning a new house?,images/vk-12.png
-51,2027-12-06 15:07 BTT,hikoki,12,Service & spares in Bhutan,images/hikoki-12.png
-52,2027-12-13 09:07 BTT,johnson,13,Apartments sell faster with a lift,images/johnson-13.png
-52,2027-12-13 11:07 BTT,ais,13,Glass expertise you can trust,images/ais-13.png
-52,2027-12-13 13:07 BTT,vk,13,Smart offices work better,images/vk-13.png
-52,2027-12-13 15:07 BTT,hikoki,13,Tough tools for tough terrain,images/hikoki-13.png
+week,date,day,brand,boosted_this_week,note
+1,2026-12-21,Mon,all four brands,,posted together before the daily schedule started
+2,2026-12-28,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+2,2026-12-29,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+2,2026-12-30,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+2,2026-12-31,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+3,2027-01-04,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+3,2027-01-05,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+3,2027-01-06,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+3,2027-01-07,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+4,2027-01-11,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+4,2027-01-12,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+4,2027-01-13,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+4,2027-01-14,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+5,2027-01-18,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+5,2027-01-19,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+5,2027-01-20,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+5,2027-01-21,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+6,2027-01-25,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+6,2027-01-26,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+6,2027-01-27,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+6,2027-01-28,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+7,2027-02-01,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+7,2027-02-02,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+7,2027-02-03,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+7,2027-02-04,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+8,2027-02-08,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+8,2027-02-09,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+8,2027-02-10,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+8,2027-02-11,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+9,2027-02-15,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+9,2027-02-16,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+9,2027-02-17,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+9,2027-02-18,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+10,2027-02-22,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+10,2027-02-23,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+10,2027-02-24,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+10,2027-02-25,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+11,2027-03-01,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+11,2027-03-02,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+11,2027-03-03,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+11,2027-03-04,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+12,2027-03-08,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+12,2027-03-09,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+12,2027-03-10,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+12,2027-03-11,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+13,2027-03-15,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+13,2027-03-16,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+13,2027-03-17,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+13,2027-03-18,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+14,2027-03-22,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+14,2027-03-23,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+14,2027-03-24,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+14,2027-03-25,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+15,2027-03-29,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+15,2027-03-30,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+15,2027-03-31,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+15,2027-04-01,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+16,2027-04-05,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+16,2027-04-06,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+16,2027-04-07,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+16,2027-04-08,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+17,2027-04-12,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+17,2027-04-13,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+17,2027-04-14,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+17,2027-04-15,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+18,2027-04-19,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+18,2027-04-20,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+18,2027-04-21,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+18,2027-04-22,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+19,2027-04-26,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+19,2027-04-27,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+19,2027-04-28,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+19,2027-04-29,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+20,2027-05-03,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+20,2027-05-04,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+20,2027-05-05,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+20,2027-05-06,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+21,2027-05-10,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+21,2027-05-11,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+21,2027-05-12,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+21,2027-05-13,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+22,2027-05-17,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+22,2027-05-18,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+22,2027-05-19,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+22,2027-05-20,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+23,2027-05-24,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+23,2027-05-25,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+23,2027-05-26,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+23,2027-05-27,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+24,2027-05-31,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+24,2027-06-01,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+24,2027-06-02,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+24,2027-06-03,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+25,2027-06-07,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+25,2027-06-08,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+25,2027-06-09,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+25,2027-06-10,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+26,2027-06-14,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+26,2027-06-15,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+26,2027-06-16,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+26,2027-06-17,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+27,2027-06-21,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+27,2027-06-22,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+27,2027-06-23,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+27,2027-06-24,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+28,2027-06-28,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+28,2027-06-29,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+28,2027-06-30,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+28,2027-07-01,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+29,2027-07-05,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+29,2027-07-06,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+29,2027-07-07,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+29,2027-07-08,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+30,2027-07-12,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+30,2027-07-13,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+30,2027-07-14,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+30,2027-07-15,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+31,2027-07-19,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+31,2027-07-20,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+31,2027-07-21,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+31,2027-07-22,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+32,2027-07-26,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+32,2027-07-27,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+32,2027-07-28,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+32,2027-07-29,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+33,2027-08-02,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+33,2027-08-03,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+33,2027-08-04,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+33,2027-08-05,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+34,2027-08-09,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+34,2027-08-10,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+34,2027-08-11,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+34,2027-08-12,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+35,2027-08-16,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+35,2027-08-17,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+35,2027-08-18,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+35,2027-08-19,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+36,2027-08-23,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+36,2027-08-24,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+36,2027-08-25,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+36,2027-08-26,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+37,2027-08-30,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+37,2027-08-31,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+37,2027-09-01,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+37,2027-09-02,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+38,2027-09-06,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+38,2027-09-07,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+38,2027-09-08,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+38,2027-09-09,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+39,2027-09-13,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+39,2027-09-14,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+39,2027-09-15,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+39,2027-09-16,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+40,2027-09-20,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+40,2027-09-21,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+40,2027-09-22,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+40,2027-09-23,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+41,2027-09-27,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+41,2027-09-28,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+41,2027-09-29,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+41,2027-09-30,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+42,2027-10-04,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+42,2027-10-05,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+42,2027-10-06,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+42,2027-10-07,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+43,2027-10-11,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+43,2027-10-12,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+43,2027-10-13,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+43,2027-10-14,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+44,2027-10-18,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+44,2027-10-19,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+44,2027-10-20,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+44,2027-10-21,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+45,2027-10-25,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+45,2027-10-26,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+45,2027-10-27,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+45,2027-10-28,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+46,2027-11-01,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+46,2027-11-02,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+46,2027-11-03,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+46,2027-11-04,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+47,2027-11-08,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+47,2027-11-09,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+47,2027-11-10,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+47,2027-11-11,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+48,2027-11-15,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+48,2027-11-16,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+48,2027-11-17,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+48,2027-11-18,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+49,2027-11-22,Mon,johnson,yes,09:07 BTT; new AI-written ad (library ad as backup)
+49,2027-11-23,Tue,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+49,2027-11-24,Wed,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+49,2027-11-25,Thu,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+50,2027-11-29,Mon,ais,yes,09:07 BTT; new AI-written ad (library ad as backup)
+50,2027-11-30,Tue,vk,,09:07 BTT; new AI-written ad (library ad as backup)
+50,2027-12-01,Wed,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+50,2027-12-02,Thu,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+51,2027-12-06,Mon,vk,yes,09:07 BTT; new AI-written ad (library ad as backup)
+51,2027-12-07,Tue,hikoki,,09:07 BTT; new AI-written ad (library ad as backup)
+51,2027-12-08,Wed,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+51,2027-12-09,Thu,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+52,2027-12-13,Mon,hikoki,yes,09:07 BTT; new AI-written ad (library ad as backup)
+52,2027-12-14,Tue,johnson,,09:07 BTT; new AI-written ad (library ad as backup)
+52,2027-12-15,Wed,ais,,09:07 BTT; new AI-written ad (library ad as backup)
+52,2027-12-16,Thu,vk,,09:07 BTT; new AI-written ad (library ad as backup)

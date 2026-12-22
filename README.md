@@ -2,14 +2,18 @@
 
 Four brands, a new ad for each brand every Monday, posted automatically to Facebook (and Instagram if linked).
 
-| Brand | Ads | Posts at (Bhutan time, every Monday) |
-|---|---|---|
-| Johnson Lifts | 13 | 09:07 |
-| AIS Windows | 13 | 11:07 |
-| V.K Industries home automation | 13 | 13:07 |
-| HiKOKI power tools | 13 | 15:07 |
+One brand is posted each day, **Monday to Thursday at 9:07 AM Bhutan time**. The order shifts by one day every week, so no brand always gets the same day:
 
-Every Monday, before the first post, the ad agent asks Claude (Anthropic's AI) to write four brand-new ads, one per brand. It uses the fact sheet in `content/brand_facts.json`, the time of year in Bhutan, and a list of past ads so ideas don't repeat. The new ads are saved in `content/generated/`, so you have a record of everything that was posted. The 52 built-in ads are a backup: if the AI step fails in any week, that week's backup ad is posted, so posting never stops. The full 52-week plan is in `content/calendar.csv` (week 1 starts Monday 21 December 2026).
+| Week | Mon | Tue | Wed | Thu |
+|---|---|---|---|---|
+| 1 (21 Dec 2026) | all four were posted together on Monday | | | |
+| 2 | AIS Windows | V.K Industries | HiKOKI | Johnson Lifts |
+| 3 | V.K Industries | HiKOKI | Johnson Lifts | AIS Windows |
+| 4 | HiKOKI | Johnson Lifts | AIS Windows | V.K Industries |
+
+Then the cycle repeats.
+
+Every Monday, before the first post of the week, the ad agent asks Claude (Anthropic's AI) to write four brand-new ads, one per brand. It uses the fact sheet in `content/brand_facts.json`, the time of year in Bhutan, and a list of past ads so ideas don't repeat. The new ads are saved in `content/generated/`, so you have a record of everything that was posted. The 52 built-in ads are a backup: if the AI step fails in any week, that week's backup ad is posted, so posting never stops. The full 52-week plan is in `content/calendar.csv` (week 1 starts Monday 21 December 2026).
 
 ## What's in this folder
 
@@ -63,7 +67,7 @@ In the repository, go to **Settings > Secrets and variables > Actions > New repo
 ### Step 8. Test, then let it run
 1. Open **Actions > Weekly social ads > Run workflow**, keep brand `all` and dry_run `1`. It should go green and show the four captions. Nothing gets posted.
 2. To check a real post once, run it again with brand `johnson` and dry_run `0`, then look at the Page.
-3. That's it. From now on, every Monday it posts at 9 AM, 11 AM, 1 PM and 3 PM, and boosts one brand. GitHub emails you if a run ever fails.
+3. That's it. From now on it posts one brand a day, Monday to Thursday at 9:07 AM, and boosts one brand a week. GitHub emails you if a run ever fails.
 
 Instagram (optional, later): convert the Instagram account to Business and link it to the Page, then add `IG_USER_ID` as a secret.
 
