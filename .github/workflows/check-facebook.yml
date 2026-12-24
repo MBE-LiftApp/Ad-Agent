@@ -2,6 +2,10 @@ name: Check Facebook setup
 
 on:
   workflow_dispatch:
+    inputs:
+      test_boost:
+        description: "1 = also test a boost (creates and deletes a paused campaign, no spend)"
+        default: "0"
 
 jobs:
   check:
@@ -15,4 +19,5 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
           META_ADS_TOKEN: ${{ secrets.META_ADS_TOKEN }}
+          TEST_BOOST: ${{ github.event.inputs.test_boost == '1' && '1' || '' }}
         run: python3 scripts/check_meta.py

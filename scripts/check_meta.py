@@ -41,3 +41,27 @@ if act:
 else:
     print("\n=== META_AD_ACCOUNT_ID secret is not set")
 print("\nAds token secret set:", bool(os.environ.get("META_ADS_TOKEN")))
+
+
+# --- Boost dry test: creates one PAUSED campaign (spends nothing), asks Meta to validate the
+# boost's ad set without creating it, then deletes the campaign again.
+if os.environ.get("TEST_BOOST"):
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    os.environ["DRY_RUN"] = "1"
+    import post_weekly as pw
+    week = pw.current_week() + 1
+    brand = pw.brand_for_day(week, 0)
+    plan = pw.boost_plan(brand, week)
+    print(f"\n=== Boost test for week {week}: Monday brand {brand}, plan {plan['nu']} Nu {plan['currency']}")
+    act = pw.resolve_ad_account(tok)
+    camp = requests.post(f"{GRAPH}/{act}/campaigns", data={
+        "name": "TEST (safe to delete) boost check", "objective": "OUTCOME_ENGAGEMENT", "status": "PAUSED",
+        "special_ad_categories": "[]", "is_adset_budget_sharing_enabled": "false", "access_token": tok}, timeout=60).json()
+    print("Campaign create (paused):", "ok" if camp.get("id") else camp)
+    if camp.get("id"):
+        v = requests.post(f"{GRAPH}/{act}/adsets", data={**pw.adset_fields(plan, camp["id"], "TEST"),
+                          "status": "PAUSED", "execution_options": '["validate_only"]', "access_token": tok}, timeout=60).json()
+        print("Ad set validation:", v)
+        d = requests.delete(f"{GRAPH}/{camp['id']}", params={"access_token": tok}, timeout=60).json()
+        print("Test campaign deleted:", d)

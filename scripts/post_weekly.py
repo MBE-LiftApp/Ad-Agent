@@ -165,22 +165,44 @@ def boost_plan(brand, week):
                 days=int(b.get("boost_days", 1)), targeting=targeting)
 
 
-def boost(post_id, plan, brand, week, n):
+def resolve_ad_account(tok):
+    """The ad account from META_AD_ACCOUNT_ID; if that can't be opened and the token can see
+    exactly one ad account, use that one instead (and say so in the log)."""
     import requests
-    act = "act_" + os.environ["META_AD_ACCOUNT_ID"].replace("act_", "")
-    tok = os.environ.get("META_ADS_TOKEN") or os.environ["FB_PAGE_TOKEN"]
-    label = f"Weekly boost W{week} {brand}-{n}"
+    want = os.environ.get("META_AD_ACCOUNT_ID", "").strip().replace("act_", "")
+    if want:
+        r = requests.get(f"{GRAPH}/act_{want}", params={"fields": "id", "access_token": tok}, timeout=60)
+        if r.ok:
+            return f"act_{want}"
+    r = requests.get(f"{GRAPH}/me/adaccounts", params={"fields": "account_id,name", "access_token": tok}, timeout=60)
+    accounts = r.json().get("data", []) if r.ok else []
+    if len(accounts) == 1:
+        print(f"Note: META_AD_ACCOUNT_ID could not be opened; using the only ad account this token can see: "
+              f"{accounts[0]['name']} ({accounts[0]['account_id']}).")
+        return f"act_{accounts[0]['account_id']}"
+    sys.exit("No usable ad account: check the META_AD_ACCOUNT_ID secret.")
+
+
+def adset_fields(plan, campaign_id, label):
     start = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=10)
     end = start + datetime.timedelta(days=plan["days"])
+    return {"name": label, "campaign_id": campaign_id, "lifetime_budget": plan["amount_minor"],
+            "start_time": start.isoformat(), "end_time": end.isoformat(),
+            "billing_event": "IMPRESSIONS", "optimization_goal": "POST_ENGAGEMENT", "destination_type": "ON_POST",
+            "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "targeting": json.dumps(plan["targeting"]),
+            "status": "ACTIVE"}
+
+
+def boost(post_id, plan, brand, week, n):
+    import requests
+    tok = os.environ.get("META_ADS_TOKEN") or os.environ["FB_PAGE_TOKEN"]
+    act = resolve_ad_account(tok)
+    label = f"Weekly boost W{week} {brand}-{n}"
     camp = check(requests.post(f"{GRAPH}/{act}/campaigns", data={
         "name": label, "objective": "OUTCOME_ENGAGEMENT", "status": "ACTIVE",
         "special_ad_categories": "[]", "is_adset_budget_sharing_enabled": "false", "access_token": tok}, timeout=60))
-    adset = check(requests.post(f"{GRAPH}/{act}/adsets", data={
-        "name": label, "campaign_id": camp["id"], "lifetime_budget": plan["amount_minor"],
-        "start_time": start.isoformat(), "end_time": end.isoformat(),
-        "billing_event": "IMPRESSIONS", "optimization_goal": "POST_ENGAGEMENT", "destination_type": "ON_POST",
-        "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "targeting": json.dumps(plan["targeting"]),
-        "status": "ACTIVE", "access_token": tok}, timeout=60))
+    adset = check(requests.post(f"{GRAPH}/{act}/adsets",
+                                data={**adset_fields(plan, camp["id"], label), "access_token": tok}, timeout=60))
     creative = check(requests.post(f"{GRAPH}/{act}/adcreatives", data={
         "name": label, "object_story_id": post_id, "access_token": tok}, timeout=60))
     ad = check(requests.post(f"{GRAPH}/{act}/ads", data={
