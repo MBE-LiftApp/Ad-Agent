@@ -30,6 +30,8 @@ show("Token", {k: d.get(k) for k in ("type", "application", "is_valid", "expires
                                       "profile_id", "scopes", "granular_scopes")})
 show("Page the ads post to (FB_PAGE_ID)", get(page, fields="id,name,link,username,followers_count,fan_count"))
 show("Older BPS Page (bpsthimphu2011)", get("bpsthimphu2011", fields="id,name,link,followers_count"))
+pt = get(page, fields="access_token")
+print("\n=== Can get a posting token for that Page:", bool(pt.get("access_token")), "" if pt.get("access_token") else pt)
 show("Token's own identity (/me)", get("me", fields="id,name"))
 show("Ad accounts reachable with this token", get("me/adaccounts", fields="account_id,name,account_status,currency,timezone_name"))
 show("Page-linked ad accounts / tasks", get(f"{page}", fields="instagram_business_account,ad_campaign"))
