@@ -38,12 +38,6 @@
   "boost": {
     "enabled": true,
     "monthly_budget_nu": 500,
-    "rotation": [
-      "johnson",
-      "ais",
-      "vk",
-      "hikoki"
-    ],
     "boost_days": 1,
     "account_currency": "INR",
     "nu_per_account_currency_unit": 1,
@@ -56,7 +50,9 @@
       "age_min": 25,
       "age_max": 60
     },
-    "_targeting_note": "Leave cities empty for all of Bhutan. To target towns, list Meta city keys, e.g. [{\"key\": \"<city key>\", \"radius\": 25, \"distance_unit\": \"kilometer\"}]."
+    "_targeting_note": "Leave cities empty for all of Bhutan. To target towns, list Meta city keys, e.g. [{\"key\": \"<city key>\", \"radius\": 25, \"distance_unit\": \"kilometer\"}].",
+    "per_boost_nu": 0,
+    "_budget_note": "Set per_boost_nu to a fixed amount per Monday boost (e.g. 500). Leave it 0 to split monthly_budget_nu across the Mondays in each month."
   },
   "website": "www.bps.bt",
   "email": "info@smartbuilding4u.com",

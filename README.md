@@ -81,7 +81,7 @@ Instagram (optional, later): convert the Instagram account to Business and link 
 
 ## Paid boosting (Nu. 500 a month)
 
-Each week, one brand's new Facebook post gets a paid boost. The brands take turns: Johnson Lifts, then AIS Windows, then V.K Industries, then HiKOKI. The monthly budget is divided by the number of Mondays in that month, so the total never goes over Nu. 500. That is Nu. 125 per boost in a 4-Monday month and Nu. 100 in a 5-Monday month. Each boost runs for 1 day. Meta needs roughly USD 1 (about Nu. 90) per day at minimum, and a short boost is how a small budget clears that. Default targeting is all of Bhutan, ages 25 to 60. You can change it in `content/config.json` under `"boost"`. Set `"enabled": false` to stop boosting. If `META_AD_ACCOUNT_ID` isn't set, posting still works without boosts. Each boost shows up in Ads Manager as "Weekly boost W<week> <brand>".
+Each week, **the Monday post gets a paid boost**, whichever brand is on Monday that week. By default the monthly budget (`monthly_budget_nu`, Nu. 500) is divided by the number of Mondays in that month, so the month's total never goes over it. That works out to Nu. 125 per boost in a 4-Monday month and Nu. 100 in a 5-Monday month. To spend a fixed amount on every Monday boost instead, set `per_boost_nu` (for example `500`). Each boost runs for `boost_days` (1 day by default). Meta needs roughly USD 1 (about Nu. 90) per day at minimum. Default targeting is all of Bhutan, ages 25 to 60. You can change it in `content/config.json` under `"boost"`. Set `"enabled": false` to stop boosting. If `META_AD_ACCOUNT_ID` isn't set, posting still works without boosts. Each boost shows up in Ads Manager as "Weekly boost W<week> <brand>".
 
 ## Changing things later
 

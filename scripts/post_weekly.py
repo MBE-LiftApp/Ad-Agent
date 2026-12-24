@@ -13,9 +13,9 @@ Environment variables (store them as GitHub Actions secrets):
   META_ADS_TOKEN      token with ads_management for that ad account (system user token is best)
   DRY_RUN=1       print what would be posted without posting
 
-Boosting: one brand per week (config "boost" -> "rotation") gets its new post boosted.
-The monthly budget is split across the Mondays in the current month, so spend never
-exceeds "monthly_budget_nu".
+Boosting: the Monday post is boosted each week (whichever brand is on Monday).
+Budget: "per_boost_nu" if set, otherwise "monthly_budget_nu" split across the Mondays
+in the current month, so the month's spend never exceeds it.
 
 Usage: python3 scripts/post_weekly.py --brand johnson|ais|vk|hikoki|all [--week N]
 """
@@ -147,11 +147,14 @@ def boost_plan(brand, week):
         return None
     if not os.environ.get("DRY_RUN") and not os.environ.get("META_AD_ACCOUNT_ID"):
         return None
-    rot = b["rotation"]
-    if rot[(week - 1) % len(rot)] != brand:
+    # Only the ad that goes out on Monday is boosted, whichever brand that is this week.
+    if brand != brand_for_day(week, 0):
         return None
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6))).date()
-    nu = int(b["monthly_budget_nu"] // mondays_in_month(today))
+    if b.get("per_boost_nu"):
+        nu = int(b["per_boost_nu"])
+    else:  # split the monthly cap over the Mondays in this month
+        nu = int(b["monthly_budget_nu"] // mondays_in_month(today))
     amount = nu / float(b.get("nu_per_account_currency_unit", 1))
     t = b["targeting"]
     geo = {"cities": t["cities"]} if t.get("cities") else {"countries": t.get("countries", ["BT"])}
