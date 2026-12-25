@@ -3,6 +3,9 @@ name: Check Facebook setup
 on:
   workflow_dispatch:
     inputs:
+      extra_page_id:
+        description: "optional: another Page ID to check access for"
+        default: ""
       test_boost:
         description: "1 = also test a boost (creates and deletes a paused campaign, no spend)"
         default: "0"
@@ -19,5 +22,6 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
           META_ADS_TOKEN: ${{ secrets.META_ADS_TOKEN }}
+          EXTRA_PAGE_ID: ${{ github.event.inputs.extra_page_id }}
           TEST_BOOST: ${{ github.event.inputs.test_boost == '1' && '1' || '' }}
         run: python3 scripts/check_meta.py

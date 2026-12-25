@@ -65,3 +65,13 @@ if os.environ.get("TEST_BOOST"):
         print("Ad set validation:", v)
         d = requests.delete(f"{GRAPH}/{camp['id']}", params={"access_token": tok}, timeout=60).json()
         print("Test campaign deleted:", d)
+
+extra = os.environ.get("EXTRA_PAGE_ID", "").strip()
+if extra:
+    show(f"Other Page {extra}", get(extra, fields="id,name,link,followers_count,fan_count"))
+    pt = get(extra, fields="access_token")
+    print("Robot token can post to that Page:", bool(pt.get("access_token")), "" if pt.get("access_token") else pt)
+    if pt.get("access_token"):
+        r = requests.get(f"{GRAPH}/{extra}", params={"fields": "tasks", "access_token": tok}, timeout=60)
+        show("Robot's tasks on that Page", r.json())
+    show("Pages the robot token can manage", get("me/accounts", fields="id,name,tasks"))
