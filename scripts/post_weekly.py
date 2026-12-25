@@ -5,7 +5,7 @@ The week's ad is picked automatically from content/config.json "start_date":
 week 1 uses ad 01, week 2 uses ad 02 ... after week 13 it starts again at 01.
 
 Environment variables (store them as GitHub Actions secrets):
-  FB_PAGE_ID      Facebook Page id
+  FB_PAGE_ID      Facebook Page id (overridden by "page_id" in content/config.json if set)
   FB_PAGE_TOKEN   system-user token (recommended) or long-lived Page access token (pages_manage_posts, pages_read_engagement,
                   instagram_basic, instagram_content_publish)
   IG_USER_ID      optional: Instagram professional account id linked to the Page
@@ -102,7 +102,8 @@ def post(brand, week):
     if os.environ.get("DRY_RUN"):
         return
     import requests
-    token, page = os.environ["FB_PAGE_TOKEN"], os.environ["FB_PAGE_ID"]
+    token = os.environ["FB_PAGE_TOKEN"]
+    page = str(CFG.get("page_id") or os.environ["FB_PAGE_ID"])  # config.json "page_id" wins if set
     # FB_PAGE_TOKEN may be a system-user token: swap it for the Page's own token if we can.
     pt = requests.get(f"{GRAPH}/{page}", params={"fields": "access_token", "access_token": token}, timeout=60)
     if pt.ok and pt.json().get("access_token"):

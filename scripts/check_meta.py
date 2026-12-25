@@ -5,7 +5,8 @@ import json, os, requests
 
 GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v24.0")
 tok = os.environ.get("FB_PAGE_TOKEN", "")
-page = os.environ.get("FB_PAGE_ID", "")
+_cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "content", "config.json")))
+page = str(_cfg.get("page_id") or os.environ.get("FB_PAGE_ID", ""))
 act = os.environ.get("META_AD_ACCOUNT_ID", "").replace("act_", "")
 
 
@@ -28,7 +29,7 @@ if not tok or not page:
 d = get("debug_token", input_token=tok).get("data", {})
 show("Token", {k: d.get(k) for k in ("type", "application", "is_valid", "expires_at", "data_access_expires_at",
                                       "profile_id", "scopes", "granular_scopes")})
-show("Page the ads post to (FB_PAGE_ID)", get(page, fields="id,name,link,username,followers_count,fan_count"))
+show("Page the ads post to", get(page, fields="id,name,link,username,followers_count,fan_count"))
 show("Older BPS Page (bpsthimphu2011)", get("bpsthimphu2011", fields="id,name,link,followers_count"))
 pt = get(page, fields="access_token")
 print("\n=== Can get a posting token for that Page:", bool(pt.get("access_token")), "" if pt.get("access_token") else pt)
