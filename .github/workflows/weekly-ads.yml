@@ -5,6 +5,10 @@ on:
     # Monday to Thursday, 09:07 Bhutan time (UTC+6). One brand per day;
     # the brand-to-day order shifts every week (see scripts/post_weekly.py).
     - cron: "7 3 * * 1-4"
+    # Backup runs in case GitHub starts the first one late or skips it. If today's
+    # brand was already posted, these do nothing (see content/posted/).
+    - cron: "41 3 * * 1-4"
+    - cron: "23 5 * * 1-4"
   workflow_dispatch:
     inputs:
       brand:
