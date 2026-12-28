@@ -73,3 +73,12 @@ jobs:
           name: this-week-images
           path: images/this-week/
           if-no-files-found: ignore
+
+      - name: Record what was posted
+        if: always()
+        run: |
+          git add content/posted 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Record posted ad"
+            git pull --rebase && git push
+          fi

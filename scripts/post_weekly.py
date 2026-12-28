@@ -101,6 +101,12 @@ def post(brand, week):
               f"for {plan['days']} day(s), targeting {plan['targeting']}\n")
     if os.environ.get("DRY_RUN"):
         return
+    # Never post the same brand twice on one day (e.g. a late scheduled run after a manual one).
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6))).date()
+    marker = os.path.join(ROOT, "content", "posted", f"{today.isoformat()}-{brand}.json")
+    if os.path.exists(marker):
+        print(f"Already posted {brand} today ({marker}); skipping.")
+        return
     import requests
     token = os.environ["FB_PAGE_TOKEN"]
     page = str(CFG.get("page_id") or os.environ["FB_PAGE_ID"])  # config.json "page_id" wins if set
@@ -114,6 +120,8 @@ def post(brand, week):
                                   files={"source": f}, timeout=120))
     photo_id = res.get("id")
     print("Facebook posted:", res)
+    os.makedirs(os.path.dirname(marker), exist_ok=True)
+    json.dump({"brand": brand, "week": week, "post": res}, open(marker, "w"), indent=2)
     if plan:
         boost(res.get("post_id") or f"{page}_{photo_id}", plan, brand, week, n if n != "new" else "AI")
 
