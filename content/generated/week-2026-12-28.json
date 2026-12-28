@@ -1,0 +1,58 @@
+{
+  "week_of": "2026-12-28",
+  "model": "claude-opus-5-5",
+  "ads": [
+    {
+      "brand": "johnson",
+      "theme": "winter sunny top floor",
+      "h": "Enjoy the sunny top floor",
+      "s": "A Johnson home lift helps the whole family reach every floor this winter",
+      "b": [
+        "Home lifts for families",
+        "Local Bhutanese technicians",
+        "ARD option for power cuts"
+      ],
+      "cta": "Book a site visit",
+      "cap": "Kuzuzangpo la! In winter, the top floor is often the warmest, sunniest room in the house, but the stairs keep some family members downstairs. A Johnson home lift makes every floor easy to reach, so the whole family can share the winter sunshine together. Johnson Lifts has built lifts since 1963, and our local Bhutanese technicians handle installation and service. Call Bhutan Professional Services to plan a home lift for your family."
+    },
+    {
+      "brand": "ais",
+      "theme": "warm winter offices",
+      "h": "A warmer office this winter",
+      "s": "Tight-sealing AIS windows keep cold drafts, dust and street noise out",
+      "b": [
+        "Seals out cold drafts",
+        "Quieter rooms for focus",
+        "Made-to-measure fit"
+      ],
+      "cta": "Get a quote for your office",
+      "cap": "Kuzuzangpo la! December mornings can be cold at work, and drafty windows let the warmth slip away. AIS windows have tight seals that keep out cold drafts, dust and noise, so your team can work in comfort all winter. The uPVC frames never need painting, and every window is made to measure and professionally installed. Contact Bhutan Professional Services for a quote for your office."
+    },
+    {
+      "brand": "vk",
+      "theme": "kids home winter break",
+      "h": "Kids home for winter break?",
+      "s": "Check heaters, geysers and lights from your phone while you are at work",
+      "b": [
+        "Heater and geyser timers",
+        "Video door phones",
+        "Smart locks for the family"
+      ],
+      "cta": "Book a site survey",
+      "cap": "Kuzuzangpo la! With schools closed for winter, children spend long days at home while parents are at work. With Home Automation by V.K Industries, you can switch heaters, geysers and lights from your phone, set timers so nothing runs all day, and see who is at the door with a video door phone. It can be added to your existing home after a site survey. Call Bhutan Professional Services to arrange yours."
+    },
+    {
+      "brand": "hikoki",
+      "theme": "MultiVolt one battery platform",
+      "h": "One battery, many tools",
+      "s": "Dry winter days are for building. Keep every HiKOKI tool running.",
+      "b": [
+        "36V also runs 18V tools",
+        "Brushless models available",
+        "Local after-sales support"
+      ],
+      "cta": "Call us for a demo",
+      "cap": "Kuzuzangpo la! The dry winter months are building season, and fitters and electricians move from site to site all day. HiKOKI MultiVolt 36V batteries also run HiKOKI 18V tools, so one battery set can power your drill, impact driver and grinder. Japanese engineering, genuine products with manufacturer warranty, and local after-sales support from Bhutan Professional Services. Call us to see the range in action."
+    }
+  ]
+}
